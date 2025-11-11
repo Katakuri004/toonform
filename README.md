@@ -13,7 +13,7 @@ Reduce LLM token costs by converting tabular JSON payloads to TOON text when it 
 ## Install
 
 ```bash
-npm install toon-optimizer
+npm install toonformer
 ```
 
 ## Quick Start
@@ -42,10 +42,10 @@ if (result.format === 'toon-text') {
 
 ```bash
 # Analyze (includes summary line with --summary)
-node dist/cli/index.cjs analyze ./tests/test2.json --provider openai --model gpt-4o-mini --summary
+npx toonformer analyze ./tests/test2.json --provider openai --model gpt-4o-mini --summary
 
 # Convert to textual TOON
-node dist/cli/index.cjs convert ./tests/test2.json --output ./results/test2.toon
+npx toonformer convert ./tests/test2.json --output ./results/test2.toon
 ```
 
 ## Examples (measured)
