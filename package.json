@@ -1,0 +1,50 @@
+{
+	"name": "toon-optimizer",
+	"version": "0.1.0",
+	"description": "Intelligent TOON optimization with cost analysis and integrations, built on @toon-format/toon.",
+	"license": "MIT",
+	"type": "module",
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js",
+			"require": "./dist/index.cjs"
+		}
+	},
+	"sideEffects": false,
+	"bin": {
+		"toon": "./dist/cli/index.cjs"
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsup",
+		"lint": "echo \"lint placeholder\"",
+		"test": "echo \"tests placeholder\"",
+		"prepare": "npm run build"
+	},
+	"dependencies": {
+		"@toon-format/toon": "^1.0.0"
+	},
+	"devDependencies": {
+		"tsup": "^8.0.1",
+		"typescript": "^5.6.3",
+		"@types/node": "^20.12.12"
+	},
+	"engines": {
+		"node": ">=18"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/your/repo"
+	},
+	"homepage": "https://your-site",
+	"bugs": {
+		"url": "https://github.com/your/repo/issues"
+	},
+	"keywords": ["TOON", "LLM", "optimization", "tokens", "cost", "json"]
+}

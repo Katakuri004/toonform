@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>TOON Playground (Prototype)</title>
+	<style>
+		body { font-family: ui-sans-serif, system-ui, sans-serif; margin: 0; padding: 16px; display: grid; gap: 12px; }
+		.row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+		textarea { width: 100%; height: 320px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+		.controls { display: flex; gap: 8px; align-items: center; }
+		.small { color: #555; font-size: 12px; }
+	</style>
+</head>
+<body>
+	<h1>TOON Playground</h1>
+	<div class="controls">
+		<button id="convertBtn">Convert →</button>
+		<button id="restoreBtn">← Restore</button>
+		<span class="small" id="stats"></span>
+	</div>
+	<div class="row">
+		<div>
+			<label>JSON</label>
+			<textarea id="jsonArea">{ "items": [ { "id": 1, "name": "Alice" }, { "id": 2, "name": "Bob" } ] }</textarea>
+		</div>
+		<div>
+			<label>TOON</label>
+			<textarea id="toonArea"></textarea>
+		</div>
+	</div>
+	<script type="module">
+		import { toTOON, fromTOON, analyzeSavings } from '../index.ts';
+		const jsonArea = document.getElementById('jsonArea');
+		const toonArea = document.getElementById('toonArea');
+		const stats = document.getElementById('stats');
+		document.getElementById('convertBtn').onclick = () => {
+			try {
+				const data = JSON.parse(jsonArea.value);
+				const toon = toTOON(data);
+				toonArea.value = JSON.stringify(toon, null, 2);
+				const a = analyzeSavings(data);
+				stats.textContent = `Recommended: ${a.recommended} • est. savings: ${a.estimatedSavingsPct.toFixed(2)}% (Δ ${a.tokenDiff} tokens)`;
+			} catch (e) {
+				alert(e.message);
+			}
+		};
+		document.getElementById('restoreBtn').onclick = () => {
+			try {
+				const toon = JSON.parse(toonArea.value);
+				const data = fromTOON(toon);
+				jsonArea.value = JSON.stringify(data, null, 2);
+			} catch (e) {
+				alert(e.message);
+			}
+		};
+	</script>
+</body>
+</html>
+
+

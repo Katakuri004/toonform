@@ -1,0 +1,36 @@
+users[5]{id,name,email,role,active,joinedAt,credits}:
+  1,Alice Johnson,alice@example.com,admin,true,2023-01-15,1500
+  2,Bob Smith,bob@example.com,user,true,2023-03-22,850
+  3,Charlie Davis,charlie@example.com,moderator,false,2022-11-08,2200
+  4,Diana Prince,diana@example.com,user,true,2024-02-14,500
+  5,Eve Martinez,eve@example.com,admin,true,2023-07-30,3100
+products[5]{productId,name,category,price,stock,inStock}:
+  PRD-001,Wireless Mouse,Electronics,29.99,150,true
+  PRD-002,USB-C Cable,Accessories,12.5,300,true
+  PRD-003,Laptop Stand,Furniture,45,0,false
+  PRD-004,Mechanical Keyboard,Electronics,89.99,75,true
+  PRD-005,Monitor Arm,Furniture,120,45,true
+transactions[5]{txId,userId,productId,quantity,total,status,timestamp}:
+  TX-2024-001,1,PRD-001,2,59.98,completed,"2024-10-15T14:30:00Z"
+  TX-2024-002,2,PRD-004,1,89.99,completed,"2024-10-16T09:15:00Z"
+  TX-2024-003,4,PRD-002,3,37.5,pending,"2024-10-17T11:45:00Z"
+  TX-2024-004,5,PRD-005,1,120,completed,"2024-10-18T16:20:00Z"
+  TX-2024-005,3,PRD-003,1,45,cancelled,"2024-10-19T10:00:00Z"
+analytics:
+  totalUsers: 5
+  activeUsers: 4
+  totalRevenue: 352.47
+  avgOrderValue: 70.49
+  topProduct: PRD-004
+  topCategory: Electronics
+config:
+  apiVersion: v2.1
+  environment: production
+  features:
+    enableCache: true
+    enableAnalytics: true
+    enableNotifications: false
+  limits:
+    maxRequestsPerMinute: 100
+    maxPayloadSize: 5242880
+    sessionTimeout: 3600

@@ -1,0 +1,287 @@
+{
+    "company": {
+      "name": "TechCorp Industries",
+      "founded": 2010,
+      "headquarters": {
+        "address": {
+          "street": "123 Innovation Drive",
+          "city": "San Francisco",
+          "state": "CA",
+          "zipCode": "94105",
+          "country": "USA",
+          "coordinates": {
+            "latitude": 37.7749,
+            "longitude": -122.4194
+          }
+        },
+        "contactInfo": {
+          "phone": "+1-555-0100",
+          "email": "contact@techcorp.com",
+          "socialMedia": {
+            "twitter": "@techcorp",
+            "linkedin": "company/techcorp",
+            "github": "techcorp"
+          }
+        }
+      },
+      "departments": [
+        {
+          "id": "dept-001",
+          "name": "Engineering",
+          "budget": 5000000,
+          "manager": {
+            "employeeId": "EMP-1001",
+            "name": "Sarah Chen",
+            "contact": {
+              "email": "sarah.chen@techcorp.com",
+              "phone": "+1-555-0101",
+              "office": {
+                "building": "Main Campus",
+                "floor": 3,
+                "room": "301A"
+              }
+            }
+          },
+          "teams": [
+            {
+              "teamId": "team-eng-001",
+              "name": "Backend",
+              "members": [
+                {
+                  "employeeId": "EMP-2001",
+                  "name": "John Smith",
+                  "role": "Senior Engineer",
+                  "skills": ["Python", "Go", "PostgreSQL"],
+                  "projects": [
+                    {
+                      "projectId": "PRJ-001",
+                      "name": "API Gateway",
+                      "status": "active",
+                      "completion": 75,
+                      "milestones": [
+                        {
+                          "id": "MS-001",
+                          "title": "Design Phase",
+                          "completed": true,
+                          "completedDate": "2024-08-15"
+                        },
+                        {
+                          "id": "MS-002",
+                          "title": "Implementation",
+                          "completed": true,
+                          "completedDate": "2024-10-20"
+                        },
+                        {
+                          "id": "MS-003",
+                          "title": "Testing",
+                          "completed": false,
+                          "dueDate": "2024-12-01"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "employeeId": "EMP-2002",
+                  "name": "Maria Garcia",
+                  "role": "Tech Lead",
+                  "skills": ["Node.js", "TypeScript", "MongoDB"],
+                  "projects": [
+                    {
+                      "projectId": "PRJ-002",
+                      "name": "Microservices Migration",
+                      "status": "planning",
+                      "completion": 20,
+                      "milestones": [
+                        {
+                          "id": "MS-004",
+                          "title": "Architecture Review",
+                          "completed": true,
+                          "completedDate": "2024-09-30"
+                        },
+                        {
+                          "id": "MS-005",
+                          "title": "Service Decomposition",
+                          "completed": false,
+                          "dueDate": "2024-11-30"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "teamId": "team-eng-002",
+              "name": "Frontend",
+              "members": [
+                {
+                  "employeeId": "EMP-2003",
+                  "name": "Alex Kim",
+                  "role": "Frontend Engineer",
+                  "skills": ["React", "Vue", "CSS"],
+                  "projects": [
+                    {
+                      "projectId": "PRJ-003",
+                      "name": "Dashboard Redesign",
+                      "status": "active",
+                      "completion": 60,
+                      "milestones": [
+                        {
+                          "id": "MS-006",
+                          "title": "UI Mockups",
+                          "completed": true,
+                          "completedDate": "2024-09-01"
+                        },
+                        {
+                          "id": "MS-007",
+                          "title": "Component Library",
+                          "completed": false,
+                          "dueDate": "2024-11-15"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dept-002",
+          "name": "Product",
+          "budget": 2500000,
+          "manager": {
+            "employeeId": "EMP-1002",
+            "name": "David Park",
+            "contact": {
+              "email": "david.park@techcorp.com",
+              "phone": "+1-555-0102",
+              "office": {
+                "building": "Main Campus",
+                "floor": 2,
+                "room": "205B"
+              }
+            }
+          },
+          "teams": [
+            {
+              "teamId": "team-prod-001",
+              "name": "Product Strategy",
+              "members": [
+                {
+                  "employeeId": "EMP-3001",
+                  "name": "Emily Brown",
+                  "role": "Product Manager",
+                  "skills": ["Roadmapping", "Analytics", "User Research"],
+                  "projects": [
+                    {
+                      "projectId": "PRJ-004",
+                      "name": "Q4 Feature Planning",
+                      "status": "active",
+                      "completion": 85,
+                      "milestones": [
+                        {
+                          "id": "MS-008",
+                          "title": "User Interviews",
+                          "completed": true,
+                          "completedDate": "2024-09-15"
+                        },
+                        {
+                          "id": "MS-009",
+                          "title": "Prioritization",
+                          "completed": true,
+                          "completedDate": "2024-10-05"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "financials": {
+        "fiscal_year": 2024,
+        "quarters": [
+          {
+            "quarter": "Q1",
+            "revenue": {
+              "total": 12500000,
+              "breakdown": {
+                "products": {
+                  "saas": 8000000,
+                  "enterprise": 3500000,
+                  "consulting": 1000000
+                },
+                "regions": {
+                  "north_america": {
+                    "us": 7000000,
+                    "canada": 1500000,
+                    "mexico": 500000
+                  },
+                  "europe": {
+                    "uk": 1500000,
+                    "germany": 1000000,
+                    "france": 500000
+                  },
+                  "asia": {
+                    "japan": 300000,
+                    "singapore": 200000
+                  }
+                }
+              }
+            },
+            "expenses": {
+              "total": 9000000,
+              "categories": {
+                "payroll": 5500000,
+                "infrastructure": 2000000,
+                "marketing": 1000000,
+                "operations": 500000
+              }
+            }
+          },
+          {
+            "quarter": "Q2",
+            "revenue": {
+              "total": 14200000,
+              "breakdown": {
+                "products": {
+                  "saas": 9000000,
+                  "enterprise": 4000000,
+                  "consulting": 1200000
+                },
+                "regions": {
+                  "north_america": {
+                    "us": 8000000,
+                    "canada": 1800000,
+                    "mexico": 600000
+                  },
+                  "europe": {
+                    "uk": 1700000,
+                    "germany": 1100000,
+                    "france": 500000
+                  },
+                  "asia": {
+                    "japan": 350000,
+                    "singapore": 150000
+                  }
+                }
+              }
+            },
+            "expenses": {
+              "total": 9500000,
+              "categories": {
+                "payroll": 5800000,
+                "infrastructure": 2200000,
+                "marketing": 1000000,
+                "operations": 500000
+              }
+            }
+          }
+        ]
+      }
+    }
+  }

@@ -1,0 +1,160 @@
+{
+    "users": [
+      {
+        "id": 1,
+        "name": "Alice Johnson",
+        "email": "alice@example.com",
+        "role": "admin",
+        "active": true,
+        "joinedAt": "2023-01-15",
+        "credits": 1500
+      },
+      {
+        "id": 2,
+        "name": "Bob Smith",
+        "email": "bob@example.com",
+        "role": "user",
+        "active": true,
+        "joinedAt": "2023-03-22",
+        "credits": 850
+      },
+      {
+        "id": 3,
+        "name": "Charlie Davis",
+        "email": "charlie@example.com",
+        "role": "moderator",
+        "active": false,
+        "joinedAt": "2022-11-08",
+        "credits": 2200
+      },
+      {
+        "id": 4,
+        "name": "Diana Prince",
+        "email": "diana@example.com",
+        "role": "user",
+        "active": true,
+        "joinedAt": "2024-02-14",
+        "credits": 500
+      },
+      {
+        "id": 5,
+        "name": "Eve Martinez",
+        "email": "eve@example.com",
+        "role": "admin",
+        "active": true,
+        "joinedAt": "2023-07-30",
+        "credits": 3100
+      }
+    ],
+    "products": [
+      {
+        "productId": "PRD-001",
+        "name": "Wireless Mouse",
+        "category": "Electronics",
+        "price": 29.99,
+        "stock": 150,
+        "inStock": true
+      },
+      {
+        "productId": "PRD-002",
+        "name": "USB-C Cable",
+        "category": "Accessories",
+        "price": 12.50,
+        "stock": 300,
+        "inStock": true
+      },
+      {
+        "productId": "PRD-003",
+        "name": "Laptop Stand",
+        "category": "Furniture",
+        "price": 45.00,
+        "stock": 0,
+        "inStock": false
+      },
+      {
+        "productId": "PRD-004",
+        "name": "Mechanical Keyboard",
+        "category": "Electronics",
+        "price": 89.99,
+        "stock": 75,
+        "inStock": true
+      },
+      {
+        "productId": "PRD-005",
+        "name": "Monitor Arm",
+        "category": "Furniture",
+        "price": 120.00,
+        "stock": 45,
+        "inStock": true
+      }
+    ],
+    "transactions": [
+      {
+        "txId": "TX-2024-001",
+        "userId": 1,
+        "productId": "PRD-001",
+        "quantity": 2,
+        "total": 59.98,
+        "status": "completed",
+        "timestamp": "2024-10-15T14:30:00Z"
+      },
+      {
+        "txId": "TX-2024-002",
+        "userId": 2,
+        "productId": "PRD-004",
+        "quantity": 1,
+        "total": 89.99,
+        "status": "completed",
+        "timestamp": "2024-10-16T09:15:00Z"
+      },
+      {
+        "txId": "TX-2024-003",
+        "userId": 4,
+        "productId": "PRD-002",
+        "quantity": 3,
+        "total": 37.50,
+        "status": "pending",
+        "timestamp": "2024-10-17T11:45:00Z"
+      },
+      {
+        "txId": "TX-2024-004",
+        "userId": 5,
+        "productId": "PRD-005",
+        "quantity": 1,
+        "total": 120.00,
+        "status": "completed",
+        "timestamp": "2024-10-18T16:20:00Z"
+      },
+      {
+        "txId": "TX-2024-005",
+        "userId": 3,
+        "productId": "PRD-003",
+        "quantity": 1,
+        "total": 45.00,
+        "status": "cancelled",
+        "timestamp": "2024-10-19T10:00:00Z"
+      }
+    ],
+    "analytics": {
+      "totalUsers": 5,
+      "activeUsers": 4,
+      "totalRevenue": 352.47,
+      "avgOrderValue": 70.49,
+      "topProduct": "PRD-004",
+      "topCategory": "Electronics"
+    },
+    "config": {
+      "apiVersion": "v2.1",
+      "environment": "production",
+      "features": {
+        "enableCache": true,
+        "enableAnalytics": true,
+        "enableNotifications": false
+      },
+      "limits": {
+        "maxRequestsPerMinute": 100,
+        "maxPayloadSize": 5242880,
+        "sessionTimeout": 3600
+      }
+    }
+  }
