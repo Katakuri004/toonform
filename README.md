@@ -1,4 +1,4 @@
-# toon-optimizer
+# toonformer
 
 Smart TOON optimization with cost analysis and integrations — built on the official `@toon-format/toon` encoder.
 
@@ -19,7 +19,7 @@ npm install toon-optimizer
 ## Quick Start
 
 ```ts
-import { toTOON, analyzeSavings, smartConvert } from 'toon-optimizer';
+import { toTOON, analyzeSavings, smartConvert } from 'toonformer';
 
 // Convert to textual TOON
 const toonText = toTOON(data);
